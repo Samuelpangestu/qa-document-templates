@@ -1,13 +1,27 @@
-# QA DOCUMENT TEMPLATES v2.0 - CLEAN & PROFESSIONAL
+# QA DOCUMENT TEMPLATES v2.1 - CLEAN & PROFESSIONAL
 
 **Status:** Production Ready
-**Versi:** 2.0 - Clean Edition
-**Terakhir Diperbarui:** 19 Mei 2026
+**Versi:** 2.1 - QATM Standard Added
+**Terakhir Diperbarui:** 2 Desember 2026
 **Dibuat Oleh:** QA INA Digital Team
 
 ---
 
-## APA YANG BARU DI V2
+## APA YANG BARU DI V2.1
+
+### Peningkatan Utama
+
+**1. Template 09 - QATM Standard**
+- Ditambahkan template baru: 09_QATM.md
+- Berisi standar QA Test Management lengkap
+- Mencakup: test case structure, execution status, bug lifecycle, priority & severity, testing matrix, automation standard, evidence standard
+- Diadaptasi dari "Complete Testing Matrix & Guidelines V2 - QATM Standard"
+- Bahasa Indonesia primary, technical terms English
+- Integrasi dengan QA Dashboard dan automation contract
+
+---
+
+## APA YANG BARU DI V2.0
 
 ### Peningkatan Utama
 
@@ -45,7 +59,7 @@
 
 ---
 
-## STRUKTUR TEMPLATES (8 TEMPLATES)
+## STRUKTUR TEMPLATES (9 TEMPLATES)
 
 ### Testing Lifecycle Mapping
 
@@ -66,6 +80,7 @@
 
 4. SUPPORTING PHASE
    ├─> Pre-UAT Check → Test Execution Summary (05)
+   ├─> QATM Standard → QATM Guidelines (09)
    └─> Final Wrap-Up → Test Closure Report (06)
 
 5. PRODUCTION RELEASE
@@ -83,6 +98,7 @@
 | Final Wrap-Up | Test Closure Report | 06 | Final Summary |
 | Security Test (VAPT) | Security Test Report | 07 | Test Results |
 | Regression Test | Regression Report | 08 | Test Results |
+| QATM Standard | QATM Guidelines | 09 | Standard & Guidelines |
 
 ---
 
@@ -156,6 +172,15 @@
 **Type:** Test Results Report
 **Unique Value:** Impact analysis, regression health tracking, comparison dengan previous cycles
 **Decision:** PASS / FAIL
+
+---
+
+### 09. QATM Standard
+**Tujuan:** QA Test Management (QATM) guidelines dan standard untuk test case management, execution, dan reporting
+**Kapan:** Digunakan sebagai acuan selama test planning, execution, dan reporting
+**Type:** Standard & Guidelines
+**Unique Value:** Comprehensive guidelines untuk QATM implementation, termasuk test case structure, execution status, bug lifecycle, priority & severity, testing matrix, automation standard, dan evidence standard
+**Scope:** Test case management, execution tracking, defect management, automation integration
 
 ---
 
@@ -354,16 +379,37 @@ qa-document-templates/
 ├── 05_TEST_EXECUTION_SUMMARY.md       (~5 pages) - Pre-UAT Check
 ├── 06_TEST_CLOSURE_REPORT.md          (~12 pages) - Final Wrap-Up
 ├── 07_SECURITY_TEST_REPORT.md         (~15 pages) - VAPT
-└── 08_REGRESSION_TEST_REPORT.md       (~10 pages) - Regression
+├── 08_REGRESSION_TEST_REPORT.md       (~10 pages) - Regression
+└── 09_QATM.md                         (~20 pages) - QATM Standard & Guidelines
 ```
 
-**Total:** 8 templates covering full testing lifecycle + semua test types
+**Total:** 9 templates covering full testing lifecycle + semua test types + QATM standard
 
 ---
 
 ## CHANGELOG
 
-### v2.0 (2026-05-19) - CURRENT
+### v2.1 (2026-12-02) - CURRENT
+**Major Changes:**
+- **NEW TEMPLATE 09 - QATM STANDARD:**
+  - Ditambahkan template 09_QATM.md (~20 pages)
+  - Comprehensive QA Test Management guidelines
+  - Mencakup: test case structure, execution status standard, bug lifecycle, priority & severity, testing matrix (API/UI/Mobile/Performance/Security/Accessibility), automation standard, evidence standard
+  - Diadaptasi dari "Complete Testing Matrix & Guidelines V2 - QATM Standard"
+  - Bahasa Indonesia primary, technical terms English
+  - Integrasi dengan QA Dashboard dan automation contract
+  - Placeholder format konsisten dengan template lain
+
+**Benefits:**
+- Complete QATM standardization dalam format template
+- Single source of truth untuk test case management
+- Clear guidelines untuk automation integration
+- Comprehensive testing matrix untuk semua test types
+- Evidence standard untuk audit dan compliance
+
+---
+
+### v2.0 (2026-05-19)
 **Major Changes:**
 - **ZERO EMOJIS:** Removed ALL emojis dan emoticons (termasuk ✓ ✗) dari semua template
 - **100% STANDARDIZED:** Format seragam di semua 8 templates

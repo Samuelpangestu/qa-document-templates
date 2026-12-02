@@ -1,4 +1,78 @@
-# SUMMARY PERUBAHAN - INDONESIAN LANGUAGE UPDATE
+# SUMMARY PERUBAHAN - QA DOCUMENT TEMPLATES
+
+## VERSI 2.1 (2026-12-02) - TEMPLATE 09 QATM
+
+### TEMPLATE BARU: 09_QATM.md
+
+**Tujuan:**
+Template baru untuk QA Test Management (QATM) yang berisi standar dan guidelines lengkap untuk pengelolaan test case, execution, dan reporting.
+
+**Konten Template 09:**
+
+1. **Struktur QATM**
+   - Definisi tab dan kolom standar (TC_Master, TC_Execution, API_Master, API_Execution, BugReport, PerfTest, Summary)
+   - Naming convention untuk tab sheet, webhook, dan report channel
+   - Integrasi dengan QA Dashboard
+
+2. **Test Case Standard**
+   - Format penulisan test case (Given-When-Then)
+   - Kolom-kolom wajib dan opsional
+   - Contoh test case untuk berbagai skenario
+
+3. **Execution Status Standard**
+   - Definisi status: TODO, IN PROGRESS, PASSED, FAILED, BLOCKED
+   - Kapan menggunakan masing-masing status
+   - Follow-up actions untuk setiap status
+
+4. **Bug Report Standard**
+   - Bug lifecycle: Open → In Progress → Fixed → Verified → Closed
+   - Status transitions dan exception rules
+   - Required fields untuk bug report
+   - Severity dan priority levels
+
+5. **Priority & Severity Standard**
+   - Definisi Critical, High, Medium, Low
+   - Perbedaan priority (business impact) vs severity (technical impact)
+   - Open blocker calculation
+
+6. **Testing Matrix**
+   - API Testing Matrix (Authentication, Authorization, Input Validation, dll)
+   - UI/Web Testing Matrix (Form Validation, Input Security, Cross-browser, dll)
+   - Mobile Testing Matrix (Installation, Permissions, Offline Mode, dll)
+   - Performance Testing Matrix (Load, Stress, Spike, Soak)
+   - Security Testing Matrix (Authentication, Authorization, Input Validation)
+   - Accessibility Testing Matrix (Keyboard, Focus, Contrast, Screen Reader)
+   - Universal Validation Matrix (Required, Security, Boundary, Format)
+
+7. **Automation Standard**
+   - Rekomendasi tools (Playwright, Appium, K6, Postman)
+   - Automation contract di QA Dashboard
+   - Naming standards untuk webhook, report channel, Jenkins job, automation tags
+   - Test environment dropdown values
+
+8. **Evidence Standard**
+   - Minimum evidence requirements per test type
+   - Evidence best practices
+
+9. **Appendix**
+   - Definition of Done untuk test scenario development
+   - Functional testing techniques (Boundary Value, Equivalence Partitioning, State Transition, Error Guessing)
+   - Priority guide (P1-P4)
+   - References (OWASP, WCAG, dll)
+
+**Sumber:**
+- Diadaptasi dari "Complete-Testing-Matrix-Guidelines-V2-QATM-Standard.md"
+- Format disesuaikan dengan template lain (Bahasa Indonesia primary, technical terms English)
+- Placeholder format konsisten dengan template 01-08
+
+**Files yang Diubah:**
+1. **09_QATM.md** - Template baru (~20 pages)
+2. **README.md** - Ditambahkan section 09, updated struktur templates (8 → 9), updated changelog
+3. **CHANGES_SUMMARY.md** - Ditambahkan section v2.1
+
+---
+
+## VERSI 2.0 (2026-05-19) - INDONESIAN LANGUAGE UPDATE
 
 ## PERUBAHAN YANG AKAN DITERAPKAN
 

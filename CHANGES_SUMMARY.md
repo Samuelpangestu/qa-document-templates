@@ -1,5 +1,30 @@
 # SUMMARY PERUBAHAN - QA DOCUMENT TEMPLATES
 
+## BELUM DIRILIS (2026-12-23) - PENGUATAN TEMPLATE 03 UAT REPORT
+
+### TEMPLATE YANG DIUBAH: 03_UAT_REPORT.md
+
+Struktur heading diselaraskan persis dengan template UAT asal, termasuk DAFTAR GAMBAR, DAFTAR TABEL, "1. Pendahuluan", "5. UAT Criteria", "7. Keputusan Penerimaan Bug", dan "10. Lampiran", serta kolom Traceability pada tabel scope. Dua penguatan heading dinyatakan eksplisit: INFORMASI DOKUMEN dan 6.5 Log Sesi UAT. Isi lain ditempatkan di bawah heading yang sudah ada.
+
+**Penguatan isi:**
+
+1. **Mode dan keputusan:** Mode A Pra-UAT, Mode B Hasil UAT, Mode C Final; status dokumen Draft/Final dipisahkan dari keputusan APPROVED/CONDITIONAL/REJECTED. Agent hanya menyusun draft dan rekomendasi; keputusan adalah tepat satu keputusan bersama Business Owner, Product Manager, dan QA Lead, terikat nomor dokumen, versi, dan tanggal. Kondisi CONDITIONAL wajib memuat PIC, deadline, cara verifikasi, jenis sebelum/sesudah rilis, dan akibat bila tidak terpenuhi.
+2. **Metric:** pass rate utama Passed/Total In-Scope dengan Blocked dan Not Executed dalam denominator; descope hanya dengan persetujuan tertulis dan riwayat tetap terlihat; pass-of-executed sebagai metric sekunder; pass rate Critical wajib 100%; execution rate terdefinisi; 0/0 ditulis N/A; tampilan satu angka desimal dengan penilaian ambang memakai nilai persis; rekonsiliasi antar ringkasan, per feature, per prioritas, detail, dan log sesi.
+3. **Keamanan akun:** kolom kata sandi dihapus. Test accounts memakai Account ID dummy (misalnya domain example.test), role, environment, purpose, dan referensi kredensial tanpa nilai secret atau PII.
+4. **Traceability dan provenance:** Requirement ID dan AC ID dengan dokumen sumber, versi, locator, dan kutipan sumber internal; versi shared memakai locator, ringkasan teredaksi, dan hash bila ada. Hubungan REQ/AC/scenario many-to-many dengan aturan cakupan dan orphan. Usulan AC turunan dilabeli belum disetujui; prefill wajib menyebut sumber; fabrikasi requirement, hasil, evidence, dan sign-off dilarang.
+5. **Criteria dan defect:** entry/exit criteria dinilai per kriteria dengan sifat mandatory/conditional, evidence, owner, status, dan waiver; blocker dibedakan dari severity; kriteria mandatory, defect Critical, dan blocker tidak dapat di-waive; defer defect Low dibatasi batas proyek dan persetujuan; waiver SIT conditional diatur terbatas. Lifecycle defect, aturan penghitungan unik/duplicate/rejected/reopened, keputusan penerimaan, dan kedaluwarsa workaround dirinci.
+6. **Evidence, feedback, kesimpulan, lampiran:** register evidence dengan ID, locator, waktu, build, hash bila ada, dan status redaksi PII/secret; feedback dengan disposition; kesimpulan berbasis metric dan criteria; lampiran dirinci; kontak tanpa alamat email dan nomor telepon pribadi secara default.
+
+**Files yang Diubah:**
+
+1. **03_UAT_REPORT.md** - Penguatan menyeluruh di atas
+2. **README.md** - Deskripsi template 03 dan entri changelog "Belum Dirilis"
+3. **CHANGES_SUMMARY.md** - Bagian ini
+
+Versi suite tidak dinaikkan; penomoran rilis berikutnya menunggu keputusan pemilik template.
+
+---
+
 ## VERSI 2.1 (2026-12-02) - TEMPLATE 09 QATM
 
 ### TEMPLATE BARU: 09_QATM.md

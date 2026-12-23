@@ -123,10 +123,11 @@
 
 ### 03. UAT Report
 **Tujuan:** User Acceptance Test results & stakeholder approval
-**Kapan:** Setelah UAT dengan stakeholders selesai
+**Kapan:** Sejak persiapan Pra-UAT sampai keputusan final stakeholder
 **Type:** Stakeholder Approval Document
 **Unique Value:** Satu-satunya dokumen dengan formal stakeholder approval
 **Decision:** APPROVED / CONDITIONAL / REJECTED
+**Mode:** A - Pra-UAT (persiapan), B - Hasil UAT (hasil dan rekomendasi agent/QA), C - Final (keputusan bersama Business Owner, Product Manager, dan QA Lead yang ditandatangani). Status dokumen Draft/Final dibedakan dari keputusan UAT. Pass rate utama adalah Passed dibagi Total In-Scope; kolom kata sandi tidak ada, traceability REQ/AC/scenario dan register evidence wajib.
 
 ---
 
@@ -388,6 +389,18 @@ qa-document-templates/
 ---
 
 ## CHANGELOG
+
+### Belum Dirilis (2026-12-23) - PENGUATAN TEMPLATE 03 UAT REPORT
+
+**Perubahan hanya pada 03_UAT_REPORT.md (dan catatan ini):**
+
+- Struktur heading diselaraskan persis dengan template UAT asal, termasuk DAFTAR GAMBAR, DAFTAR TABEL, "5. UAT Criteria", dan "7. Keputusan Penerimaan Bug"; INFORMASI DOKUMEN dan 6.5 Log Sesi UAT dinyatakan eksplisit sebagai penguatan.
+- Tiga mode dokumen (A Pra-UAT, B Hasil UAT, C Final); status Draft/Final dipisahkan dari keputusan APPROVED/CONDITIONAL/REJECTED; agent hanya memberi rekomendasi, keputusan adalah tepat satu keputusan bersama Business Owner, Product Manager, dan QA Lead yang terikat nomor, versi, dan tanggal dokumen.
+- Rumus metric baku: pass rate utama Passed/Total In-Scope (Blocked dan Not Executed masuk denominator), descope hanya dengan persetujuan dan riwayat, pass-of-executed sebagai metric sekunder, pass rate Critical wajib 100%, 0/0 ditulis N/A, satu angka desimal, dan rekonsiliasi antar tabel.
+- Kolom kata sandi dihapus; test accounts memakai Account ID dummy, environment, purpose, dan referensi kredensial tanpa nilai secret atau PII.
+- Traceability REQ/AC/scenario many-to-many dengan register sumber (versi, locator, kutipan internal; versi shared memakai locator, ringkasan teredaksi, dan hash bila ada), provenance dan larangan fabrikasi, register evidence, entry/exit criteria dengan evidence/owner/status/waiver, serta lifecycle dan penghitungan defect termasuk reopened, duplicate, rejected, dan kedaluwarsa workaround.
+
+Catatan ini tidak menaikkan versi suite; penomoran rilis berikutnya menunggu keputusan pemilik template.
 
 ### v2.1 (2026-12-02) - CURRENT
 **Major Changes:**
